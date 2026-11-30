@@ -266,11 +266,6 @@
 <li class="toctree-l1"><a class="reference internal" href="../projects/conducting.html">Conducting Experimental Sessions</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../projects/analysis.html">Data Analysis</a></li>
 </ul>
-<p aria-level="2" class="caption" role="heading"><span class="caption-text">Cognitive Brain Imaging</span></p>
-<ul class="nav bd-sidenav">
-<li class="toctree-l1"><a class="reference internal" href="../cbi/meeg.html">Introduction to EEG &amp; MEG</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../cbi/mri.html">Introduction to (f)MRI</a></li>
-</ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Miscellaneous</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="../general/assignments.html">Assignments</a></li>
@@ -564,8 +559,8 @@
 <h2>Test your Knowledge!<a class="headerlink" href="#test-your-knowledge" title="Link to this heading">#</a></h2>
 <div class="cell tag_remove-input docutils container">
 <div class="cell_output docutils container">
-<div class="output text_html"><div id="csCEQQipazTo" data-shufflequestions="False" data-shuffleanswers="True" data-preserveresponses="false" data-numquestions="1000000" data-maxwidth="600" style="border-radius: 10px; text-align: left"><style>
-#csCEQQipazTo {
+<div class="output text_html"><div id="cyatMTvIVaMt" data-shufflequestions="False" data-shuffleanswers="True" data-preserveresponses="false" data-numquestions="1000000" data-maxwidth="600" style="border-radius: 10px; text-align: left"><style>
+#cyatMTvIVaMt {
    --jq-multiple-choice-bg: #392061;
    --jq-mc-button-bg: #fafafa;
    --jq-mc-button-border: #e0e0e0e0;
@@ -788,7 +783,7 @@
         background-color: var(--jq-correct-color);
     }
 }
-</style></div><script type="application/javascript">var questionscsCEQQipazTo=[
+</style></div><script type="application/javascript">var questionscyatMTvIVaMt=[
     {
         "question": "Which psychological approach focuses on observable relationships between the participant and their environment?",
         "type": "multiple_choice",
@@ -1960,10 +1955,10 @@ function make_string(qa, outerqDiv, qDiv, aDiv, id) {
   setTimeout(() => controller.abort(), 5000);
   fetch("https://raw.githubusercontent.com/JackEdTaylor/expra-wise26/master/lecture/introduction/cogneuro_lang_quiz.json", { signal })
     .then(response => response.json())
-    .then(json => show_questions(json, csCEQQipazTo))
+    .then(json => show_questions(json, cyatMTvIVaMt))
     .catch(err => {
       console.log("Fetch error or timeout", err);
-      show_questions(questionscsCEQQipazTo, csCEQQipazTo);
+      show_questions(questionscyatMTvIVaMt, cyatMTvIVaMt);
     });
 }
 }
