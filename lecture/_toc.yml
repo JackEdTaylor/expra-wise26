@@ -46,11 +46,6 @@ parts:
       #- file: projects/presentations
       #- file: projects/posters
 
-  - caption: Cognitive Brain Imaging
-    chapters:
-      - file: cbi/meeg
-      - file: cbi/mri
-
   - caption: Miscellaneous
     chapters:
     - file: general/assignments
